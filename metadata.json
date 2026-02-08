@@ -1,0 +1,7 @@
+{
+  "name": "Shamim Portfolio - AI Enhanced",
+  "description": "A high-end senior developer portfolio featuring interactive AI chat, voice-enabled virtual twin, and dynamic project visualizations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
